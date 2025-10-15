@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Vape Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">VAPE</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="cart"><a href="cart.html">🛒</a></div>
+  </header>
+
+  <!-- Checkout Section -->
+  <section class="checkout-page">
+    <h1>Checkout</h1>
+  <form action="https://api.web3forms.com/submit" method="POST" id="order-form"></form>
+    <!-- Hidden Settings -->
+  <input type="hidden" name="access_key" value="a0f64333-951d-4221-a8ad-c9be428288ab">
+  <input type="hidden" name="_subject" value="New Vape Store Order">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_next" value="http://127.0.0.1:5500/thankyou.html">
+
+      <!-- Billing Info -->
+      <h3>Billing Information</h3>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="text" placeholder="Phone Number" required>
+      <input type="text" placeholder="Street Address" required>
+      <input type="text" placeholder="City" required>
+      <input type="text" placeholder="Postal Code" required>
+      <input type="text" placeholder="Country" required>
+
+      <!-- Payment Info -->
+<h3>Payment Method</h3>
+
+<div class="payment-options">
+  <label><input type="radio" name="payment" value="bitcoin" required> Bitcoin (BTC)</label>
+  <label><input type="radio" name="payment" value="usdt"> Tether (USDT)</label>
+  <label><input type="radio" name="payment" value="paypal"> PayPal (Family & Friends)</label>
+  <label><input type="radio" name="payment" value="zelle"> Zelle</label>
+  <label><input type="radio" name="payment" value="applepay"> Apple Pay</label>
+  <label><input type="radio" name="payment" value="giftcard"> Gift Card</label>
+  <label><input type="radio" name="payment" value="cashapp"> cashapp</label>
+  <label><input type="radio" name="payment" value="Other"> OTHERS</label>
+</div>
+
+<button type="submit" class="place-order-btn">Place Order</button>
+
+    </form>
+  </section>
+<script>
+  // Load cart items into the hidden textarea
+  function prepareOrderDetails() {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let details = "🛒 Order Details:\n\n";
+
+    cart.forEach(item => {
+      details += `${item.name} x${item.quantity} - £${(item.price * item.quantity).toFixed(2)}\n`;
+    });
+
+    let total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+    details += `\nTotal: £${total.toFixed(2)}`;
+    document.getElementById("order-details").value = details;
+  }
+
+  // Send form data to Web3Forms and show a message
+  document.getElementById("order-form").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    const form = e.target;
+    const result = document.getElementById("result");
+    const formData = new FormData(form);
+
+    const response = await fetch(form.action, {
+      method: form.method,
+      body: formData,
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (response.ok) {
+      result.innerHTML = "✅ Order sent successfully! Check your email.";
+      localStorage.removeItem("cart"); // clear cart after order
+      form.reset();
+    } else {
+      result.innerHTML = "⚠️ Something went wrong. Please try again.";
+    }
+  });
+
+  document.addEventListener("DOMContentLoaded", prepareOrderDetails);
+</script>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <p>© 2025 Vape Store. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

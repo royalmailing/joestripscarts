@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - Vape Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">VAPE</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="cart">
+    <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+  </div>
+  </header>
+
+  <!-- Shop Page -->
+  <section class="shop">
+    <h1>🛍 Our Products</h1>
+    <div class="shop-grid">
+
+      <!-- 15 vape products -->
+      <div class="product-card">
+        <img src="cake1.jpg" alt="Cake">
+        <h3>CAKE</h3>
+        <p class="price">£49.99</p>
+        <button class="add-to-cart"
+    data-name="cake"
+    data-price="49.99"
+    data-image="cake1.jpg">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="super-8-548207_400x.webp" alt="super-8">
+        <h3>SUPER-8</h3>
+        <p class="price">£34.99</p>
+          <button class="add-to-cart"
+    data-name="super 8"
+    data-price=" £34.99"
+    data-image="super-8-548207_400x.webp">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="cbd-disposable-vapes-247118.webp" alt="cbd-disposable-vapes">
+        <h3>cbd-disposable-vape</h3>
+        <p class="price">£34.99</p>
+          <button class="add-to-cart"
+    data-name="cbd-disposable-vape"
+    data-price="34.99"
+    data-image="cbd-disposable-vapes-247118.webp">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="thca-disposable-vapes-664463_400x.webp" alt="thca-disposable-vapes">
+        <h3>thca-disposable-vape</h3>
+        <p class="price">£50.00</p>
+          <button class="add-to-cart"
+    data-name="thca-disposable-vapes"
+    data-price="49.99"
+    data-image="thca-disposable-vapes-664463_400x.webp">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="OIP.webp" alt="Zenith Pod">
+        <h3>Zenith Pod</h3>
+        <p class="price">£49.99</p>
+          <button class="add-to-cart"
+    data-name="Zenith pod"
+    data-price="49.99"
+    data-image="OIP.webp">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="pulse.webp" alt="Pulse Air">
+        <h3>Pulse Air</h3>
+        <p class="price">£54.99</p>
+          <button class="add-to-cart"
+    data-name="pulse air"
+    data-price="54.99"
+    data-image="pulse.webp">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="fusion.webp" alt="Fusion X">
+        <h3>Fusion X</h3>
+        <p class="price">£64.99</p>
+          <button class="add-to-cart"
+    data-name="fusion x"
+    data-price="64.99"
+    data-image="fusion.webp">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="Vapsolo-Galaxy-30000-Puffs-Disposable-Vape-Wholesale.webp" alt="Galaxy">
+        <h3>Galaxy One</h3>
+        <p class="price">£44.99</p>
+          <button class="add-to-cart"
+    data-name="galaxy"
+    data-price="44.99"
+    data-image="Vapsolo-Galaxy-30000-Puffs-Disposable-Vape-Wholesale.webp">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="03-Vaporesso-Gen-200-vape-kit-Aurora-Green-www-Guardianvape-co-uk.jpg" alt="Vaporesso Gen 200 Vape Box Mod Kit">
+        <h3>Vaporesso Gen 200 Vape Box Mod Kit</h3>
+        <p class="price">£44.99</p>
+          <button class="add-to-cart"
+    data-name="v"
+    data-price="44.99"
+    data-image="03-Vaporesso-Gen-200-vape-kit-Aurora-Green-www-Guardianvape-co-uk.jpg">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="drag.jpg" alt="DRAGVAPES">
+        <h3>DRAG</h3>
+        <p class="price">£59.99</p>
+          <button class="add-to-cart"
+    data-name="DRAGVAPES"
+    data-price="59.99"
+    data-image="drag.jpg">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="Pod-Vaper-Desechable-Strawberry-Ice-Volt-Pocket (1).jpg" alt="Volt Pod">
+        <h3>Volt Pod</h3>
+        <p class="price">£42.99</p>
+          <button class="add-to-cart"
+    data-name="Pod-Vaper-Desechable-Strawberry-Ice-Volt-Pocket"
+    data-price="42.99"
+    data-image="Pod-Vaper-Desechable-Strawberry-Ice-Volt-Pocket (1).jpg">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="PHA.jpg" alt="Phantom X">
+        <h3>Phantom X</h3>
+        <p class="price">£89.99</p>
+          <button class="add-to-cart"
+    data-name="Phantom x"
+    data-price="89.99"
+    data-image="PHA.jpg">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="aceite-de-thc.jpg" alt="THC">
+        <h3>THC</h3>
+        <p class="price">£39.99</p>
+          <button class="add-to-cart"
+    data-name="thc"
+    data-price="39.99"
+    data-image="aceite-de-thc.jpg">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="E.avif" alt="Eclipse Pro">
+        <h3>Eclipse Pro</h3>
+        <p class="price">£99.99</p>
+          <button class="add-to-cart"
+    data-name="Eclipse pro"
+    data-price="99.99"
+    data-image="E.avif">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="PACKWOOD.jpg" alt="PACKWOOD">
+        <h3>PACKWOOD</h3>
+        <p class="price">£69.99</p>
+          <button class="add-to-cart"
+    data-name="PACKWOOD"
+    data-price="69.99"
+    data-image="PACKWOOD.jpg">
+    Add to Cart
+  </button>
+      </div>
+
+      <div class="product-card">
+        <img src="PACKMAN.jpg" alt="PACKMAN">
+        <h3>PACKMAN</h3>
+        <p class="price">£69.99</p>
+          <button class="add-to-cart"
+    data-name="PACKMAN"
+    data-price="69.99"
+    data-image="PACKMAN.jpg">
+    Add to Cart
+  </button>
+      </div>
+      <!-- Edibles -->
+    <h1>Edibles 🍪</h1>
+    <div class="product-grid edibles-section">
+      <div class="product">
+        <img src="ed 1.jpg" alt="Edible 1">
+        <h3>Gummies (500mg)</h3>
+        <p>£25.00</p>
+        <button class="add-to-cart"
+          data-name="Gummies (500mg)"
+          data-price="25.00"
+          data-image="ed 1.jpg">
+          Add to Cart
+        </button>
+      </div>
+      <div class="product">
+        <img src="trix.jpg" alt="trix">
+        <h3>trix 600mg</h3>
+        <p>£30.00</p>
+        <button class="add-to-cart"
+          data-name="trix edibles"
+          data-price="30.00"
+          data-image="trix.jpg">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- THC -->
+    <h1>THC 🌿</h1>
+    <div class="product-grid thc-section">
+      <div class="product">
+        <img src="thc oil.webp" alt="THC Oil">
+        <h3>THC Oil (1g)</h3>
+        <p>£40.00</p>
+        <button class="add-to-cart"
+          data-name="THC Oil (1g)"
+          data-price="40.00"
+          data-image="thc oil.webp">
+          Add to Cart
+        </button>
+      </div>
+      <div class="product">
+        <img src="thc oil 2.webp" alt="THC Oil">
+        <h3>THC Oil (1g)</h3>
+        <p>£35.00</p>
+        <button class="add-to-cart"
+          data-name="THC Oil (1g)"
+          data-price="35.00"
+          data-image="thc oil.webp">
+          Add to Cart
+        </button>
+      </div>
+      <div class="product">
+        <img src="cana.webp" alt="THC Flower">
+        <h3>Cannabis Flower (3.5g)</h3>
+        <p>£35.00</p>
+        <button class="add-to-cart"
+          data-name="Cannabis Flower (3.5g)"
+          data-price="35.00"
+          data-image="cana.webp">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+
+    </div>
+  </section>
+  <!-- Info Note -->
+<div class="shop-note">
+  <p>✨ Other products are available — <a href="contact.html">contact us</a> for more information or enquiries.</p>
+</div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Contact Us</a>
+    </div>
+<script src="cart.js"></script>
+<section id="order">
+  <h2>Place an Order</h2>
+  <form id="vapeOrderForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+
+    <select name="product" required>
+      <option value="">Select a Product</option>
+      <option value="Disposable Vape">Disposable Vape</option>
+      <option value="THC Edibles">THC Edibles</option>
+      <option value="CBD Oil">CBD Oil</option>
+      <option value="Accessories">Accessories</option>
+    </select>
+
+    <input type="number" name="quantity" placeholder="Quantity" min="1" required>
+
+    <textarea name="message" placeholder="Extra details (e.g., flavor preference, delivery address)" required></textarea>
+    
+    <button type="submit">Send Order</button>
+  </form>
+
+  <p id="order-status"></p>
+</section>
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("email_XqHTWvU05wQbvJ7mQPd2OpaB"); // Replace with your EmailJS Public Key
+  })();
+
+  document.getElementById("vapeOrderForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    
+    emailjs.sendForm("service_4pspn9mCE", "__ejs-test-mail-service__", this)
+      .then(() => {
+        document.getElementById("order-status").innerText = "✅ Order sent successfully!";
+        this.reset();
+      }, (err) => {
+        document.getElementById("order-status").innerText = "❌ Failed to send order. Try again.";
+        console.error("EmailJS Error:", err);
+      });
+  });
+</script>
+    <p>© 2025 Vape Store. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
